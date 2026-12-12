@@ -114,7 +114,7 @@ def wykonaj_testy_l5_2() -> None:
     print("\n--- 1. Pierwsze rozwiązanie pobrane przez next() ---")
     print(pierwsze.rysuj(numer=1))
 
-    # 2. Pobranie pierwszych 3 rozwiązań
+    # 2. Pobranie pierwszych 3 rozwiązań 
     print("\n--- 2. Pierwsze trzy rozwiązania ---")
     for nr, rozw in enumerate(rozwiazania_krolowych(Plansza(rozmiar=8)), start=1):
         if nr <= 3:
